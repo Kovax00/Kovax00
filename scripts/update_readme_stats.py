@@ -104,11 +104,12 @@ def build_ascii_telemetry(user: dict) -> str:
     header_pad = max(1, 78 - len(header_left) - len(header_right))
     header_line = f"│{header_left}{' ' * header_pad}{header_right}│"
 
-    c1 = f"  STARS      {total_stars:>5}  "
-    c2 = f"  FOLLOWERS   {followers:>5}  "
-    c3 = f"  REPOS       {public_repos:>5}  "
-    c4 = f"  ACTIVITY    {yearly_contribs:>5}  "
+    c1 = f"  STARS    {total_stars:>5}  "
+    c2 = f"  FOLLOWERS {followers:>5}  "
+    c3 = f"  REPOS     {public_repos:>5}  "
+    c4 = f"  ACTIVITY  {yearly_contribs:>5}  "
     stats_line = f"│{c1}│{c2}│{c3}│{c4}│"
+    assert len(header_line) == 80 and len(stats_line) == 80, (len(header_line), len(stats_line))
 
     lines = [
         "```text",

@@ -143,7 +143,7 @@ Focused proof-of-concept implementations studying **Windows internals**, **evasi
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │  GITHUB TELEMETRY // @Kovax00          SINCE OCT 2024 · SYNC 2026-12-13 UTC  │
 ├──────────────────┬───────────────────┬───────────────────┬───────────────────┤
-│  STARS         40  │  FOLLOWERS     118  │  REPOS           9  │  ACTIVITY       30  │
+│  STARS       40  │  FOLLOWERS   118  │  REPOS         9  │  ACTIVITY     31  │
 └──────────────────┴───────────────────┴───────────────────┴───────────────────┘
 
 CODEBASE DISTRIBUTION · 7 ORIGINAL PUBLIC REPOS · 1.03 MB · 4 FORKS
