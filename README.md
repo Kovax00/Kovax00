@@ -4,9 +4,9 @@
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Byron_Manzor-0D111A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/byron-manzor-b15b84376/)
-[![TikTok](https://img.shields.io/badge/TikTok-@kovax00-0D111A?style=for-the-badge&logo=tiktok&logoColor=FF2A55)](https://www.tiktok.com/@kovax00)
-[![KerneX Flagship](https://img.shields.io/badge/Flagship-KerneX-0D111A?style=for-the-badge&logo=kalilinux&logoColor=00E5FF)](https://github.com/Kovax00/KerneX)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Byron_Manzor-0A66C2?style=for-the-badge&labelColor=0D111A&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/byron-manzor-b15b84376/)
+[![TikTok](https://img.shields.io/badge/TikTok-@kovax00-1E293B?style=for-the-badge&labelColor=0D111A&logo=tiktok&logoColor=FF2A55)](https://www.tiktok.com/@kovax00)
+[![KerneX Flagship](https://img.shields.io/badge/Flagship-KerneX-0891B2?style=for-the-badge&labelColor=0D111A&logo=kalilinux&logoColor=00E5FF)](https://github.com/Kovax00/KerneX)
 [![GitHub Followers](https://img.shields.io/github/followers/Kovax00?label=Followers&style=for-the-badge&color=FF2A55&labelColor=0D111A&logo=github&logoColor=white)](https://github.com/Kovax00?tab=followers)
 
 <br />
@@ -24,22 +24,14 @@ Building real-world tooling from scratch — from zero-root mobile Linux contain
 
 <table>
   <tr>
-    <td width="26%" align="center" valign="middle">
-      <a href="https://github.com/Kovax00/KerneX">
-        <img src="https://raw.githubusercontent.com/Kovax00/KerneX/main/logo-kernex-debian.png" width="96" alt="KerneX Debian" />
-        &nbsp;
-        <img src="https://raw.githubusercontent.com/Kovax00/KerneX/main/vKali/logo-kernex-kali.png" width="96" alt="KerneX Kali" />
-      </a>
+    <td width="28%" align="center" valign="middle">
+      <a href="https://github.com/Kovax00/KerneX"><img src="https://raw.githubusercontent.com/Kovax00/KerneX/main/logo-kernex-debian.png" width="80" alt="KerneX Debian" /></a>&nbsp;&nbsp;<a href="https://github.com/Kovax00/KerneX"><img src="https://raw.githubusercontent.com/Kovax00/KerneX/main/vKali/logo-kernex-kali.png" width="80" alt="KerneX Kali" /></a>
       <br /><br />
-      <a href="https://github.com/Kovax00/KerneX/releases/latest">
-        <img src="https://img.shields.io/github/v/release/Kovax00/KerneX?style=for-the-badge&color=FF2A55&labelColor=0D111A&label=Release" alt="KerneX Latest Release" />
-      </a>
+      <a href="https://github.com/Kovax00/KerneX/releases/latest"><img src="https://img.shields.io/github/v/release/Kovax00/KerneX?style=for-the-badge&color=FF2A55&labelColor=0D111A&label=Release" alt="KerneX Latest Release" /></a>
       <br />
-      <a href="https://github.com/Kovax00/KerneX/stargazers">
-        <img src="https://img.shields.io/github/stars/Kovax00/KerneX?style=for-the-badge&color=00E5FF&labelColor=0D111A" alt="KerneX Stars" />
-      </a>
+      <a href="https://github.com/Kovax00/KerneX/stargazers"><img src="https://img.shields.io/github/stars/Kovax00/KerneX?style=for-the-badge&color=00E5FF&labelColor=0D111A" alt="KerneX Stars" /></a>
     </td>
-    <td width="74%" valign="top">
+    <td width="72%" valign="top">
       <h3><a href="https://github.com/Kovax00/KerneX">KerneX — Real Debian 12 &amp; Kali Rolling Linux for Android</a></h3>
       <p>
         Boot a genuine, full-featured <strong>Debian 12 (Bookworm)</strong> or <strong>Kali GNU/Linux Rolling</strong> environment directly on Android — <strong>Zero Root required</strong>, offline-ready out of the box, engineered in <strong>Kotlin + C++ NDK</strong>.
