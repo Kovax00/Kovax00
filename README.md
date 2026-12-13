@@ -1,19 +1,3 @@
-```text
-    _..---._           _.---.._          __ __  ____  _    __  ___    _  __  ____   ____
-  .'  .--.  '.  \ /  .'  .--.  '.       / //_/ / __ \| |  / / /   |  | |/ / / __ \ / __ \
- /  .'    '.  \ (o) /  .'    '.  \     / ,<   / / / /| | / / / /| |  |   / / / / // / / /
-|  /  .--.  \  \_|_/  /  .--.  \  |   / /| | / /_/ / | |/ / / ___ | /   | / /_/ // /_/ /
-| |  | () |  |  | |  |  | () |  | |  /_/ |_| \____/  |___/ /_/  |_|/_/|_| \____/ \____/
- \ \  '--'  /  /| |\  \  '--'  / /   ----------------------------------------------------
-  '.\      /.-' | | '-.\      /.'    user       ::  kovax00 (Byron)
-    '-.__.'  .-'| |'-.  '.__.-'      role       ::  Offensive Security & Systems Dev
-         .' /   | |   \ '.           flagship   ::  KerneX (Debian 12 & Kali on Android)
-        /  /  . | | .  \  \          research   ::  Win32 Hooks | HVNC | C2 | Crypto
-       |  |  / \| |/ \  |  |         languages  ::  C++ | Kotlin | Python | PS | Bash
-        \  '-'  \ /  '-'  /          platforms  ::  Android NDK | Linux | Windows 11
-         '-----' V '-----'           motto      ::  Build. Break. Understand.
-```
-
 <p align="center">
   <a href="https://www.linkedin.com/in/byron-manzor-b15b84376/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="18" height="18" align="absmiddle" alt="LinkedIn" />&nbsp;<strong>LinkedIn</strong></a>
   &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
