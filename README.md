@@ -4,13 +4,13 @@
  /  .'    '.  \ (o) /  .'    '.  \     / ,<   / / / /| | / / / /| |  |   / / / / // / / /
 |  /  .--.  \  \_|_/  /  .--.  \  |   / /| | / /_/ / | |/ / / ___ | /   | / /_/ // /_/ /
 | |  | () |  |  | |  |  | () |  | |  /_/ |_| \____/  |___/ /_/  |_|/_/|_| \____/ \____/
- \ \  '--'  /  /| |\  \  '--'  / /   ────────────────────────────────────────────────────
+ \ \  '--'  /  /| |\  \  '--'  / /   ----------------------------------------------------
   '.\      /.-' | | '-.\      /.'    user       ::  kovax00 (Byron)
     '-.__.'  .-'| |'-.  '.__.-'      role       ::  Offensive Security & Systems Dev
          .' /   | |   \ '.           flagship   ::  KerneX (Debian 12 & Kali on Android)
-        /  /  . | | .  \  \          research   ::  Win32 Hooks · HVNC · C2 · Crypto
-       |  |  / \| |/ \  |  |         languages  ::  C++ · Kotlin · Python · PS · Bash
-        \  '-'  \ /  '-'  /          platforms  ::  Android NDK · Linux · Windows 11
+        /  /  . | | .  \  \          research   ::  Win32 Hooks | HVNC | C2 | Crypto
+       |  |  / \| |/ \  |  |         languages  ::  C++ | Kotlin | Python | PS | Bash
+        \  '-'  \ /  '-'  /          platforms  ::  Android NDK | Linux | Windows 11
          '-----' V '-----'           motto      ::  Build. Break. Understand.
 ```
 
@@ -19,7 +19,7 @@
   &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
   <a href="https://www.tiktok.com/@kovax00"><img src="https://cdn.simpleicons.org/tiktok/EE1D52" width="17" height="17" align="absmiddle" alt="TikTok" />&nbsp;<strong>@kovax00</strong></a>
   &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/Kovax00/KerneX"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="20" height="20" align="absmiddle" alt="KerneX" />&nbsp;<strong>KerneX v1.4.0</strong></a>
+  <a href="https://github.com/Kovax00/KerneX"><img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="20" height="20" align="absmiddle" alt="KerneX" />&nbsp;<strong>KerneX v1.4.0</strong></a>
   &nbsp;&nbsp;&nbsp;&middot;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Kovax00?tab=followers"><img src="https://cdn.simpleicons.org/github/8B949E" width="18" height="18" align="absmiddle" alt="GitHub" />&nbsp;<strong>GitHub (@Kovax00)</strong></a>
 </p>
@@ -41,7 +41,7 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="22" height="22" alt="C++" title="C++ NDK" />&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="22" height="22" alt="Android" title="Android" />&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="22" height="22" alt="Debian" title="Debian 12" />&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="22" height="22" alt="Kali Linux" title="Kali Rolling" />
+      <img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="22" height="22" alt="Kali Linux" title="Kali Rolling" />
       <br /><br />
       <a href="https://github.com/Kovax00/KerneX/releases/latest"><img src="https://img.shields.io/github/v/release/Kovax00/KerneX?style=flat-square&color=1F2937&labelColor=0D1117&label=release" alt="KerneX Release" /></a>
       &nbsp;
@@ -91,7 +91,7 @@ Focused proof-of-concept implementations studying **Windows internals**, **evasi
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="22" height="22" align="absmiddle" alt="Kali Linux" />&nbsp;&nbsp;Offensive Security &amp; Research</h3>
+      <h3><img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="22" height="22" align="absmiddle" alt="Kali Linux" />&nbsp;&nbsp;Offensive Security &amp; Research</h3>
       <ul>
         <li>Windows Internals &amp; Win32 API Hooking</li>
         <li>Adversary Emulation (MITRE ATT&amp;CK / APT Tradecraft)</li>
@@ -116,20 +116,20 @@ Focused proof-of-concept implementations studying **Windows internals**, **evasi
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" /><br /><sub><strong>C++</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="36" height="36" alt="Kotlin" /><br /><sub><strong>Kotlin</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br /><sub><strong>Python</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="36" height="36" alt="PowerShell" /><br /><sub><strong>PowerShell</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="36" height="36" alt="Bash" /><br /><sub><strong>Bash</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cmake/cmake-original.svg" width="36" height="36" alt="CMake" /><br /><sub><strong>CMake</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="36" height="36" alt="C++" /><br /><sub><strong>C++</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="36" height="36" alt="Kotlin" /><br /><sub><strong>Kotlin</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br /><sub><strong>Python</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" width="36" height="36" alt="PowerShell" /><br /><sub><strong>PowerShell</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="36" height="36" alt="Bash" /><br /><sub><strong>Bash</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cmake/cmake-original.svg" width="36" height="36" alt="CMake" /><br /><sub><strong>CMake</strong></sub></td>
     </tr>
     <tr>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="36" height="36" alt="Android NDK" /><br /><sub><strong>Android NDK</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="36" height="36" alt="Debian 12" /><br /><sub><strong>Debian 12</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" width="36" height="36" alt="Kali Linux" /><br /><sub><strong>Kali Linux</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" /><br /><sub><strong>Linux</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="36" height="36" alt="Windows 11" /><br /><sub><strong>Win32 API</strong></sub></td>
-      <td align="center" width="90"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" /><br /><sub><strong>Git</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="36" height="36" alt="Android NDK" /><br /><sub><strong>Android NDK</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="36" height="36" alt="Debian 12" /><br /><sub><strong>Debian 12</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.simpleicons.org/kalilinux/367BF0" width="36" height="36" alt="Kali Linux" /><br /><sub><strong>Kali Linux</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" /><br /><sub><strong>Linux</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="36" height="36" alt="Windows 11" /><br /><sub><strong>Win32 API</strong></sub></td>
+      <td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" height="36" alt="Git" /><br /><sub><strong>Git</strong></sub></td>
     </tr>
   </table>
 </div>
@@ -140,24 +140,22 @@ Focused proof-of-concept implementations studying **Windows internals**, **evasi
 
 <!-- TELEMETRY:START -->
 ```text
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  GITHUB TELEMETRY // @Kovax00          SINCE OCT 2024 · SYNC 2026-12-13 UTC  │
-├──────────────────┬───────────────────┬───────────────────┬───────────────────┤
-│  STARS       40  │  FOLLOWERS   118  │  REPOS         9  │  ACTIVITY     31  │
-└──────────────────┴───────────────────┴───────────────────┴───────────────────┘
++------------------------------------------------------------------------------+
+|  GITHUB TELEMETRY // @Kovax00          SINCE OCT 2024 | SYNC 2026-12-13 UTC  |
++------------------+-------------------+-------------------+-------------------+
+|  STARS       40  |  FOLLOWERS   118  |  REPOS         9  |  ACTIVITY     32  |
++------------------+-------------------+-------------------+-------------------+
 
-CODEBASE DISTRIBUTION · 7 ORIGINAL PUBLIC REPOS · 1.03 MB · 4 FORKS
-────────────────────────────────────────────────────────────────────────────────
-Kotlin      [████████████████████████████████░░░░░░░░]   81.0%   (1 repo)
-Python      [██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   14.5%   (5 repos)
-C++         [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]    2.2%   (2 repos)
-Shell       [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]    2.2%   (1 repo)
-CMake       [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]    0.1%   (1 repo)
+CODEBASE DISTRIBUTION | 7 ORIGINAL PUBLIC REPOS | 1.03 MB | 4 FORKS
+--------------------------------------------------------------------------------
+Kotlin      [################################........]   81.0%   (1 repo)
+Python      [######..................................]   14.5%   (5 repos)
+C++         [#.......................................]    2.2%   (2 repos)
+Shell       [#.......................................]    2.2%   (1 repo)
+CMake       [........................................]    0.1%   (1 repo)
 ```
 <!-- TELEMETRY:END -->
 
-```text
-────────────────────────────────────────────────────────────────────────────────
-EOF // Kovax00 · Offensive Security & Systems Dev · Build. Break. Understand.
-────────────────────────────────────────────────────────────────────────────────
-```
+<p align="center">
+  <code>EOF // Kovax00 | Offensive Security &amp; Systems Dev | Build. Break. Understand.</code>
+</p>

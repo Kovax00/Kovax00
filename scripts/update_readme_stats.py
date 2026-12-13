@@ -100,27 +100,27 @@ def build_ascii_telemetry(user: dict) -> str:
     # Exact 80-column ASCII telemetry frame
     # Column widths inside borders: 18 + 1 + 19 + 1 + 19 + 1 + 19 = 78 inner chars (+2 borders = 80)
     header_left = f"  GITHUB TELEMETRY // @{USERNAME}"
-    header_right = f"SINCE {member_since} · SYNC {updated_str}  "
+    header_right = f"SINCE {member_since} | SYNC {updated_str}  "
     header_pad = max(1, 78 - len(header_left) - len(header_right))
-    header_line = f"│{header_left}{' ' * header_pad}{header_right}│"
+    header_line = f"|{header_left}{' ' * header_pad}{header_right}|"
 
     c1 = f"  STARS    {total_stars:>5}  "
     c2 = f"  FOLLOWERS {followers:>5}  "
     c3 = f"  REPOS     {public_repos:>5}  "
     c4 = f"  ACTIVITY  {yearly_contribs:>5}  "
-    stats_line = f"│{c1}│{c2}│{c3}│{c4}│"
+    stats_line = f"|{c1}|{c2}|{c3}|{c4}|"
     assert len(header_line) == 80 and len(stats_line) == 80, (len(header_line), len(stats_line))
 
     lines = [
         "```text",
-        "┌──────────────────────────────────────────────────────────────────────────────┐",
+        "+------------------------------------------------------------------------------+",
         header_line,
-        "├──────────────────┬───────────────────┬───────────────────┬───────────────────┤",
+        "+------------------+-------------------+-------------------+-------------------+",
         stats_line,
-        "└──────────────────┴───────────────────┴───────────────────┴───────────────────┘",
+        "+------------------+-------------------+-------------------+-------------------+",
         "",
-        f"CODEBASE DISTRIBUTION · {len(orig_repos)} ORIGINAL PUBLIC REPOS · {format_size(total_bytes)} · {total_forks} FORKS",
-        "────────────────────────────────────────────────────────────────────────────────",
+        f"CODEBASE DISTRIBUTION | {len(orig_repos)} ORIGINAL PUBLIC REPOS | {format_size(total_bytes)} | {total_forks} FORKS",
+        "--------------------------------------------------------------------------------",
     ]
 
     bar_len = 40
@@ -129,7 +129,7 @@ def build_ascii_telemetry(user: dict) -> str:
         filled = round((size / total_bytes) * bar_len)
         if filled == 0 and pct >= 0.5:
             filled = 1
-        bar = "█" * filled + "░" * (bar_len - filled)
+        bar = "#" * filled + "." * (bar_len - filled)
         rcount = lang_repos[name]
         rlabel = "1 repo" if rcount == 1 else f"{rcount} repos"
         lines.append(f"{name:<12}[{bar}]  {pct:5.1f}%   ({rlabel})")
