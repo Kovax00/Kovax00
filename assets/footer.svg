@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84" viewBox="0 0 1000 84" role="img" aria-label="Kovax00 Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="50%" stop-color="#0D1220"/>
+      <stop offset="100%" stop-color="#070A12"/>
+    </linearGradient>
+    <linearGradient id="footAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A55"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="footBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A55" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1.5" y="1.5" width="997" height="81" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes pulseBar {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .bar { animation: pulseBar 3.2s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#footClip)">
+    <rect x="0" y="0" width="1000" height="84" fill="url(#footBg)"/>
+    <rect class="bar" x="0" y="0" width="1000" height="3" fill="url(#footAccent)"/>
+    <!-- Subtle cyber accents -->
+    <path d="M 16 26 L 16 18 L 28 18" fill="none" stroke="#FF2A55" stroke-width="1.5" stroke-opacity="0.7"/>
+    <path d="M 984 26 L 984 18 L 972 18" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.7"/>
+    <path d="M 16 58 L 16 66 L 28 66" fill="none" stroke="#FF2A55" stroke-width="1.5" stroke-opacity="0.7"/>
+    <path d="M 984 58 L 984 66 L 972 66" fill="none" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.7"/>
+
+    <text x="500" y="39" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#F1F5F9" letter-spacing="2.2">KOVAX00  //  OFFENSIVE SECURITY &amp; SYSTEMS ENGINEERING</text>
+    <text x="500" y="61" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="1.2">BUILD  ·  BREAK  ·  UNDERSTAND  ·  AUTHORIZED RESEARCH ONLY</text>
+  </g>
+  <rect x="1.5" y="1.5" width="997" height="81" rx="12" fill="none" stroke="url(#footBorder)" stroke-width="1.2"/>
+</svg>
